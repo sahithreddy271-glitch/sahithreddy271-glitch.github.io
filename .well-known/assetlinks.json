@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "in.overpoweredstudios.lumiremote",
-    "sha256_cert_fingerprints": ["3B:3E:F0:D8:AB:1F:13:00:7F:61:CC:57:B3:31:B3:61:D6:9F:46:E7:E5:C7:27:CC:44:E9:1F:31:DD:09:CC:60"]
+    "sha256_cert_fingerprints": ["F2:21:7D:16:F7:F9:1B:0E:67:41:86:0D:C4:32:71:C1:EA:A6:86:A1:BD:2C:B6:3B:82:90:46:D4:FB:73:0B:C8"]
   }
 }]
